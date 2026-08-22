@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Shop || KICKORA</title>
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/shop_style.css">
+</head>
+
+<body>
+
+    <header>
+        <h2>KICKORA</h2>
+        <div class="logo">
+            <img src="img/" alt="">
+        </div>
+
+        <nav>
+            <a href="index.html">Home</a>
+            <a href="index.html#Collection">Collection</a>
+            <a href="#About">About</a>
+        </nav>
+        <div class="header-cart">
+            <span><i class="fa-solid fa-magnifying-glass"></i></span>
+            <span><i class="fa-regular fa-heart"></i></span>
+            <span class="cart-icon-wrap">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-badge">0</span>
+            </span>
+        </div>
+    </header>
+
+    <section class="shopPage">
+        <p><a href="index.html">Home</a> / <a href="shop.html">Shop</a></p>
+        <h2>ALL SHOES</h2>
+        <div class="row">
+            <div class="container">
+                <aside class="filters">
+                    <div class="filter-box">
+                        <h4>CATEGORY</h4>
+                        <label><input type="checkbox"> All Shoes</label>
+                        <label><input type="checkbox"> Sneakers</label>
+                        <label><input type="checkbox"> Running</label>
+                        <label><input type="checkbox"> Model</label>
+                    </div>
+
+                    <div class="filter-box">
+                        <h4>PRICE</h4>
+                        <div class="price-values">
+                            <span>$0</span>
+                            <span>$1500</span>
+                        </div>
+                        <input type="range" min="0" max="1500" value="1500">
+                    </div>
+
+                    <div class="filter-box">
+                        <h4>SIZE</h4>
+                        <div class="sizes">
+                            <button>38</button><button>39</button><button>40</button>
+                            <button>41</button><button>42</button><button>43</button>
+                            <button>44</button><button>45</button><button>46</button>
+                        </div>
+                    </div>
+
+                    <div class="filter-box">
+                        <h4>COLOR</h4>
+                        <div class="colors">
+                            <span class="black"></span><span class="orange"></span>
+                            <span class="yellow"></span><span class="gray"></span>
+                            <span class="blue"></span><span class="red"></span>
+                        </div>
+                    </div>
+
+                    <div class="filter-box">
+                        <h4>BRAND</h4>
+                        <label><input type="checkbox"> Nike</label>
+                        <label><input type="checkbox"> Adidas</label>
+                        <label><input type="checkbox"> Puma</label>
+                        <label><input type="checkbox"> New Balance</label>
+                        <label><input type="checkbox"> Converse</label>
+                        <label><input type="checkbox"> Vans</label>
+                        <button class="clear-filter">Clear Filters</button>
+                    </div>
+                </aside>
+
+                <div class="products-container">
+                    <div class="selector-shop">
+                        <form action="">
+                            <select name="search-product" id="search-product">
+                                <option value="allShoes">All Shoes</option>
+                                <option value="modern">Modern</option>
+                                <option value="ranning">Ranning</option>
+                            </select>
+                        </form>
+                        <div class="search-box">
+                            <i class="fa-solid fa-magnifying-glass"></i>
+                            <input type="text" id="searchInput" placeholder="Search products..."
+                                onkeyup="searchProducts()">
+                        </div>
+                    </div>
+                    <div class="allproducts" id="allproducts"></div>
+                    <div class="pagination" id="pagination"></div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>YOUR CART (<span id="cartCount">0</span>)</h3>
+            <button class="close-cart" id="closeCart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">Your cart is empty</div>
+        </div>
+
+        <div class="cart-footer">
+            <div class="cart-row">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">$0.00</span>
+            </div>
+            <button class="checkout-btn" onclick="location.href='cart.html'">CHECKOUT</button>
+            <button class="continue-btn" id="continueShopping">CONTINUE SHOPPING</button>
+        </div>
+    </div>
+
+    <script src="js/all.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script type="module" src="js/main_shop.js"></script>
+
+</body>
+
+</html>

@@ -1,0 +1,267 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>E-commerce Shoe Brand</title>
+    <link rel="icon" href="img/ChatGPT Image Aug 12, 2026, 12_19_54 AM.png">
+
+    <!-- Link Swiper's CSS -->
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.css" />
+
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+
+</head>
+
+<body>
+
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="loading-content">
+            <h1>KICKORA</h1>
+            <div class="loading-bar">
+                <div class="loading-progress" id="loadingProgress"></div>
+            </div>
+            <p class="loading-text">Loading products...</p>
+        </div>
+    </div>
+
+    <header>
+        <h2>KICKORA</h2>
+        <div class="logo">
+            <img src="img/" alt="">
+        </div>
+
+        <nav>
+            <a href="#Home">Home</a>
+            <a href="shop.html">Shop</a>
+            <a href="#Collection">Collection</a>
+            <a href="#footer">About</a>
+            <a href="login.html">admin</a>
+        </nav>
+        <div class="header-cart">
+            <span><i class="fa-solid fa-magnifying-glass"></i></span>
+            <span><i class="fa-regular fa-heart"></i></span>
+            <span class="cart-icon-wrap">
+                <i class="fa-solid fa-cart-shopping"></i>
+                <span class="cart-badge">0</span>
+            </span>
+        </div>
+    </header>
+
+    <div class="nav-bar-bottom">
+        <span>
+            <i class="fa-regular fa-house"></i>
+            <p>Home</p>
+        </span>
+        <span>
+            <i class="fa-regular fa-heart"></i>
+            <p>FAV</p>
+        </span>
+        <span class="cart cart-icon-wrap">
+            <i class="fa-solid fa-cart-shopping"></i>
+            <span class="cart-badge">0</span>
+            <p>Cart</p>
+        </span>
+    </div>
+
+    <main>
+        <section class="home" id="Home">
+            <div class="row">
+                <div class="container">
+                    <div class="liftHo">
+                        <p>New Arrivals</p>
+                        <h1>STEP INTO <br> EXTRAORDINARY</h1>
+                        <h5>
+                            Premium sneekers designed for <br> performance, Built for style.
+                        </h5>
+                        <div class="home-btn">
+                            <a class="shop" href="shop.html">SHOP NOW</a>
+                            <a class="exp" href="#Collection">EXPLORE</a>
+                        </div>
+                    </div>
+                    <div class="heroHo">
+                        <!-- Swiper -->
+                        <div class="swiper mySwiper">
+                            <div class="swiper-wrapper">
+                                <div class="swiper-slide">
+                                    <img src="img/shoes/air force nike hcp.png" alt="">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="img/shoes/Black and Silver Saucony Running Shoe.png" alt="">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="img/shoes/Grey New Balance Trail Sneaker Cutout.png" alt="">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="img/shoes/Black New Balance Trail Sneaker Cutout.png" alt="">
+                                </div>
+                                <div class="swiper-slide">
+                                    <img src="img/shoes/Navy and White Retro Court Sneaker.png" alt="">
+                                </div>
+                            </div>
+                            <div class="swiper-pagination"></div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="bottomHo">
+                <div class="offer">
+                    <span class="span-icon">
+                        <i class="fa-regular fa-truck"></i>
+                    </span>
+                    <span>
+                        <p>Free delivery</p>
+                        <p class="secP">on an order over $2500.</p>
+                    </span>
+                </div>
+                <div class="offer">
+                    <span class="span-icon">
+                        <i class="fa-solid fa-arrow-rotate-left"></i>
+                    </span>
+                    <span>
+                        <p>Easy Return</p>
+                        <p class="secP">5 day return poicy.</p>
+                    </span>
+                </div>
+                <div class="offer">
+                    <span class="span-icon">
+                        <i class="fa-regular fa-star"></i>
+                    </span>
+                    <span>
+                        <p>High Quality</p>
+                        <p class="secP">Premium materials made to last.</p>
+                    </span>
+                </div>
+                <div class="offer">
+                    <span class="span-icon">
+                        <i class="fa-solid fa-headset"></i>
+                    </span>
+                    <span>
+                        <p>Support 24h</p>
+                        <p class="secP">We're here to help</p>
+                    </span>
+                </div>
+            </div>
+        </section>
+
+        <section id="Collection">
+            <div class="headelems">
+                <h4>New Arrivals</h4> <span><a href="shop.html">All Product</a></span>
+            </div>
+            <div class="arrivals" id="arrivals"></div>
+
+            <div class="bestSale">
+                <div class="item-sale">
+                    <div class="text-item-sale">
+                        <h3>SUMMER SALE</h3>
+                        <h1>UP TO <br>40% OFF</h1>
+                        <a href="">Shop now</a>
+                    </div>
+                    <div class="img-sale">
+                        <img src="img/shoes/air force nike hcp.png" alt="">
+                    </div>
+                </div>
+                <div class="item-sale">
+                    <div class="text-item-sale">
+                        <h3>NEW COLLECTION</h3>
+                        <h1>FOR EVERY<br>MOVE</h1>
+                        <a href="">EXPLORE</a>
+                    </div>
+                    <div class="img-sale">
+                        <img src="img/shoes/Black and Silver Saucony Running Shoe.png" alt="">
+                    </div>
+                </div>
+            </div>
+
+            <div class="headelems">
+                <h4>BEST SELLERS</h4> <span><a href="shop.html">All Product</a></span>
+            </div>
+            <div class="best-sellers" id="best-sellers"></div>
+        </section>
+    </main>
+
+    <footer id="footer">
+        <div class="topfooter">
+            <div class="social-footer">
+                <h2>KICKORA</h2>
+                <p>Lorem ipsum dolor sit amet consectetur <br> adipisicing elit. Odit, iure?</p>
+                <div class="links-social">
+                    <a href=""><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href=""><i class="fa-brands fa-instagram"></i></a>
+                    <a href=""><i class="fa-brands fa-twitter"></i></a>
+                    <a href=""><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-shop">
+                <h3>SHOP</h3>
+                <p>All Shoes</p>
+                <p>Ranning</p>
+                <p>Modern</p>
+                <p>Sneakers</p>
+            </div>
+            <div class="footer-help">
+                <h3>HELP</h3>
+                <p>order truck</p>
+                <p>shipping</p>
+                <p>returns</p>
+                <p>FAQ</p>
+                <p>size guide</p>
+                <p>contact us</p>
+            </div>
+            <div class="footer-about">
+                <h3>ABOUT</h3>
+                <p>our story</p>
+                <p>press</p>
+                <p>carters</p>
+            </div>
+            <div class="email-footer">
+                <h3>NEWSLETTER</h3>
+                <p>Subscribe to get updates on new<br>Arrivals and Offer</p>
+                <div class="input-email-footer">
+                    <form action="">
+                        <input type="email" placeholder="  Enter your email" required>
+                        <button type="submit"><i class="fa-solid fa-arrow-right"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+        <div class="bottomfooter">
+            &copy; 2025 KICKORA. All Rights reviewed
+        </div>
+    </footer>
+
+    <!-- Cart Overlay -->
+    <div class="cart-overlay" id="cartOverlay"></div>
+
+    <!-- Cart Sidebar -->
+    <div class="cart-sidebar" id="cartSidebar">
+        <div class="cart-header">
+            <h3>YOUR CART (<span id="cartCount">0</span>)</h3>
+            <button class="close-cart" id="closeCart"><i class="fa-solid fa-xmark"></i></button>
+        </div>
+        <div class="cart-items" id="cartItems">
+            <div class="empty-cart">Your cart is empty</div>
+        </div>
+        <div class="cart-footer">
+            <div class="cart-row">
+                <span>Subtotal</span>
+                <span id="cartSubtotal">$0.00</span>
+            </div>
+            <button class="checkout-btn" onclick="location.href='cart.html'">CHECKOUT</button>
+            <button class="continue-btn" id="continueShopping">CONTINUE SHOPPING</button>
+        </div>
+    </div>
+
+    <!-- Swiper JS -->
+    <script src="https://cdn.jsdelivr.net/npm/swiper@14.0.1/swiper-bundle.min.js"></script>
+    <script src="js/all.min.js"></script>
+    <script src="js/bootstrap.bundle.min.js"></script>
+    <script src="js/swipper.js"></script>
+    <script type="module" src="js/main.js"></script>
+</body>
+
+</html>
